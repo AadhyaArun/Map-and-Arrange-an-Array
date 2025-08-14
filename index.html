@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sort and Reverse Numbers</title>
+</head>
+
+<body bgcolor="#9dd7f5">
+    <h3 style="color:rgb(80, 80, 226); font-family: Verdana;">Mapping and arranging an array! The Array for both will be- <mark>66, 55, 33, 44, 11, 2 </mark></h3>
+    <p style="color:steelblue">Click the button to sort the array in ascending/descending order</p>
+    <button onclick="ascending()">Ascending order</button>
+    <button onclick="descending()">Descending order</button>
+    <p id="result"></p>
+    <p style="color:steelblue"> See all the numbers added by 100!</p>
+    <p id="product_value"></p>
+    <script>
+        var points = [66, 55, 33, 44, 11, 22];
+        document.getElementById("result").innerHTML = points;
+        function ascending() {
+            points.sort(function (a, b) { return a - b });
+            document.getElementById("result").innerHTML = points;
+        }
+        function descending() {
+            points.sort(function (a, b) { return b - a });
+            document.getElementById("result").innerHTML = points;
+        }
+            var numbers = [66, 55, 33, 44, 11, 2]
+            function myFunction(num) {
+                return num + 100
+            }
+            var newarray = numbers.map(myFunction);
+            document.getElementById("product_value").innerHTML = newarray;
+    </script>
+</body>
+</html>
